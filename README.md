@@ -1,0 +1,15 @@
+# The Ruskey–Savage conjecture in sufficiently large dimensions
+
+This repository contains a [proposed proof](proof-ai-generated.md) of the following statement.
+
+**Theorem.** There exists an integer $n_0$ such that for every $n \ge n_0$, every matching in the $n$-dimensional hypercube $Q_n$ extends to a Hamilton cycle.
+
+The proof gives no explicit value for $n_0$, and the current estimates require astronomically large dimensions.
+
+Several AI systems have reviewed the argument, but no human expert has reviewed it yet.
+
+A Lean 4 formalization is underway and will likely be added here as work continues on simplifying the proof and extending the result to every dimension $n \ge 2$.
+
+## License
+
+Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
