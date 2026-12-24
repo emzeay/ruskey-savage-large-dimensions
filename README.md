@@ -1,6 +1,6 @@
 # The Ruskey–Savage conjecture in sufficiently large dimensions
 
-For related results, see the [Ruskey-Savage conjecture repository](https://github.com/emzeay/ruskey-savage-conjecture).
+> For more related results, please see the [ruskey-savage conjecture](https://github.com/emzeay/ruskey-savage-conjecture) repository.
 
 This repository contains a [proposed proof](proof-ai-generated.md) of the following statement.
 
