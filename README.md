@@ -12,6 +12,8 @@ Several AI systems have reviewed the argument, but no human expert has reviewed 
 
 A Lean 4 formalization is underway and will likely be added here as work continues on simplifying the proof and extending the result to every dimension $n \ge 2$.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
